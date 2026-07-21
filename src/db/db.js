@@ -1,4 +1,5 @@
-const mongoose = require('mongoose')
+import dotenv from "dotenv"
+import mongoose from "mongoose"
 
 const connectDb = async ()=>{
     try {
@@ -9,4 +10,5 @@ const connectDb = async ()=>{
         process.exit(1)
     }
 }
-module.exports = connectDb
+
+export default connectDb;
